@@ -1,13 +1,6 @@
 {
-  "openweather_api_key": "9cb92991d55fc44fe48ef37eaa167bb9",
-  "update_interval": 300,
-  "screen_width": 1920,
-  "screen_height": 1080,
-  "asset_dir": "assets",
-  "output_dir": "output",
-  "fallback_location": {
-    "lat": 25.2048,
-    "lon": 55.2708
-  },
-  "font_path": "assets/fonts/SegoeUI.ttf"
+"openweathermap_api_key": "ac56aaac9616d9301e8ffbb3734f813e",
+"latitude": 21.1702,
+"longitude": 72.8311,
+"update_interval_seconds": 600
 }
